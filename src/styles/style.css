@@ -259,7 +259,7 @@ section {
 }
 
 .section-home {
-  background-image: url('./background.avif');
+  background-image: url('/background.avif');
   background-size: cover;
   background-position: center center;
 }
